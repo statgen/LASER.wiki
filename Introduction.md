@@ -1,0 +1,1 @@
+LASER is a tool for ancestry estimation.
